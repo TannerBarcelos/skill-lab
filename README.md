@@ -34,7 +34,7 @@ Skill lab borrows its main idea from [MLflow](https://mlflow.org/), a tool that 
 
 It has two parts that share one record for each version of a skill:
 
-- **The web app** is where you build, test, compare and score skill versions.
+- **The web app** is where you build, test, compare and score skill versions. It will use [TanStack Start](https://tanstack.com/start), a framework for building full web apps with React.
 - **The workflow client** is a command-line tool that runs next to your coding agent. It installs the approved version of each skill and notes how real sessions went.
 
 ```mermaid
